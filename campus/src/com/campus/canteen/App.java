@@ -8,12 +8,12 @@ import java.sql.SQLException;
 
 public class App {
     public static void main(String[] args) {
-        try (Connection conn = DatabaseConnection.getConnection()) {
-            // connection OK, nothing to print
-        } catch (SQLException e) {
-            System.err.println("Database connection failed: " + e.getMessage());
-            return;
-        }
+//        try (Connection conn = DatabaseConnection.getConnection()) {
+//            // connection OK, nothing to print
+//        } catch (SQLException e) {
+//            System.err.println("Database connection failed: " + e.getMessage());
+//            return;
+//        }
 
         try {
             MainMenu mainMenu = new MainMenu();
